@@ -1,0 +1,30 @@
+2026-02-13 09:10:12 | INFO | Application started
+2026-02-13 09:10:15 | INFO | Connected to database
+2026-02-13 09:10:20 | WARNING | Slow query detected | query_id=451
+2026-02-13 09:10:25 | INFO | User login successful | user_id=101
+2026-02-13 09:10:28 | ERROR | Database timeout | user_id=101
+2026-02-13 09:10:32 | INFO | Retry database connection
+2026-02-13 09:10:35 | INFO | Database connection restored
+2026-02-13 09:11:02 | INFO | User login successful | user_id=205
+2026-02-13 09:11:10 | ERROR | Invalid password attempt | user_id=205
+2026-02-13 09:11:15 | WARNING | High memory usage detected
+2026-02-13 09:12:01 | INFO | Scheduled job started | job_id=77
+2026-02-13 09:12:10 | INFO | Scheduled job completed | job_id=77
+2026-02-13 09:13:05 | ERROR | File not found | file=report.csv
+2026-02-13 09:13:12 | INFO | File upload started | file=data.csv
+2026-02-13 09:13:18 | INFO | File upload completed | file=data.csv
+2026-02-13 09:14:02 | WARNING | Disk usage at 85%
+2026-02-13 09:14:10 | ERROR | Disk write failure
+2026-02-13 09:15:22 | INFO | User logout | user_id=101
+2026-02-13 09:15:40 | INFO | Cache cleared
+2026-02-13 09:16:05 | ERROR | Database timeout | user_id=305
+2026-02-13 09:16:12 | INFO | Retry database connection
+2026-02-13 09:16:20 | INFO | Database connection restored
+2026-02-13 09:17:01 | WARNING | Slow query detected | query_id=462
+2026-02-13 09:17:25 | INFO | Background sync started
+2026-02-13 09:17:45 | INFO | Background sync completed
+2026-02-13 09:18:02 | ERROR | Invalid API token | api_key=xyz123
+2026-02-13 09:18:10 | INFO | Token refresh initiated
+2026-02-13 09:18:18 | INFO | Token refresh successful
+2026-02-13 09:19:00 | WARNING | CPU usage at 90%
+2026-02-13 09:19:15 | INFO | Health check passed
